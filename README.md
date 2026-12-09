@@ -15,7 +15,7 @@ Explore sales performance and answer practical business questions using SQL quer
 |---|---|
 | `database.sql` | Creates the database and tables with primary/foreign keys and constraints |
 | `sample_data.sql` | Inserts realistic sample customers, products, orders, order items, and payments |
-| `analysis_queries.sql` | 15 business analysis queries with comments |
+| `analysis_queries.sql` | 15 business analysis queries plus a payment-method bonus query |\n| `INSIGHTS.md` | Guide for interpreting results and writing a portfolio summary |
 
 ## How to run
 1. Install MySQL 8.0+ and open MySQL Workbench.
@@ -49,10 +49,10 @@ Each SQL file can be opened and executed in MySQL Workbench. Run the files in th
 - An order can have a payment record.
 
 ## Notes on the sample data
-This is a small, fictional dataset created for learning and demonstration. Revenue calculations use orders with a `PAID` payment status. The sample is not real company data.
+This is a small, fictional dataset created for learning and demonstration. Revenue calculations use payment records with `payment_status = 'PAID'`. The sample is not real company data. Payment status and order status are separate fields.
 
 ## Skills demonstrated
-SQL querying, database creation, table relationships, primary and foreign keys, constraints, filtering, sorting, grouping, aggregate functions, joins, subqueries, CTEs, CASE expressions, and window functions.
+SQL querying, database creation, table relationships, primary and foreign keys, constraints, filtering, sorting, grouping, aggregate functions, joins, subqueries, CTEs, CASE expressions, Common Table Expressions (CTEs), date functions, and window functions.
 
 ## Author
 **Jeeva Prabu**  
